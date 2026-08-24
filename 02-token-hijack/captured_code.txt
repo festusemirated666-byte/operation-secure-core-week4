@@ -1,0 +1,2 @@
+┌──(kali㉿kali)-[~]
+└─$echo "20086a0d9bfad7ed7adf0a8e50462436a2535a5cc57f46e476b4a60a21ea47c3" > captured_code.txt
